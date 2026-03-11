@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1773238139119" clover="3.2.0">
+  <project timestamp="1773238139119" name="All files">
+    <metrics statements="4" coveredstatements="4" conditionals="5" coveredconditionals="5" methods="1" coveredmethods="1" elements="10" coveredelements="10" complexity="0" loc="4" ncloc="4" packages="1" files="1" classes="1"/>
+    <file name="phoneFormatter.js" path="/home/Alex/PycharmProjects/ajs-phone/src/js/phoneFormatter.js">
+      <metrics statements="4" coveredstatements="4" conditionals="5" coveredconditionals="5" methods="1" coveredmethods="1"/>
+      <line num="3" count="10" type="stmt"/>
+      <line num="6" count="10" type="cond" truecount="5" falsecount="0"/>
+      <line num="7" count="5" type="stmt"/>
+      <line num="11" count="5" type="stmt"/>
+    </file>
+  </project>
+</coverage>
